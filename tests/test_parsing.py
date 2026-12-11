@@ -3,7 +3,7 @@ from src.hashcat.crack import (
     _extract_password_from_lines,
     _parse_show_output,
 )
-
+ 
 
 def test_extract_password_valid():
     lines = {"WPA*02*abc123*...", "WPA*02*abc123*...:mypassword1"}
